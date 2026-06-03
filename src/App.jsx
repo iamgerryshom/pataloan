@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import AuthScreen from "./screens/AuthScreen";
-import HomeScreen from "./screens/HomeScreen";
+import MainScreen from "./screens/MainScreen";
 
 export default function App() {
   return (
@@ -8,9 +8,7 @@ export default function App() {
 
       <Routes>
 
-        <Route path="/" element={<HomeScreen />} />
-
-        <Route path="/auth" element={<AuthScreen />} />
+        <Route path="/" element={<MainScreen />} />
 
       </Routes>
     </BrowserRouter>
